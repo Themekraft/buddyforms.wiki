@@ -2,7 +2,7 @@
 
 **Documentation**<br>
 You can find the BuddyForms Documentation in our help desc.<br>
-[http://docs.buddyforms.com](docs.buddyforms.com)
+[http://docs.buddyforms.com](http://docs.buddyforms.com)
 
 **Report Issues**<br>
 For issues submission please use the Github Issue tracker.
