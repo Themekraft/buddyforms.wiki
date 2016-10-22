@@ -1,7 +1,7 @@
 # Welcome to the BuddyForms Wiki!
 
 **Documentation**<br>
-You can find the BuddyForms Documentation in our help desc.
+You can find the BuddyForms Documentation in our help desc.<br>
 [docs.buddyforms.com](docs.buddyforms.com)
 
 **Report Issues**<br>
